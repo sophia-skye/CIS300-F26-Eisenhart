@@ -246,7 +246,7 @@ main.reviews-page aside {
 }
 
 .artist img{
-    padding-left: 15px;
+    padding-left: 20px;
     width: 80%;
     height: auto;
     display: block;
@@ -255,7 +255,7 @@ main.reviews-page aside {
 
 .review-box p {
     text-indent: 10px;
-    color: #185054
+    color: #428a8f
 }
 
 figcaption {
@@ -274,6 +274,14 @@ figcaption {
     width: auto;
     margin-top: 0px;
     margin-left: -15px;
+}
+
+.stars img{
+    width: 55%;
+    height: auto;
+    margin-top: -30px;
+    margin-bottom: -10px;
+    display: block;
 }
 
 /* --- FAVORITES --------------------------------- */
@@ -348,7 +356,7 @@ form {
     background-color: rgb(206, 226, 234);
     color: #185054;
     font-weight: bold;
-    width: 350px; padding: 10px; 
+    width: 40%; padding: 10px; 
 }
 label { 
     float: left; 
@@ -362,11 +370,12 @@ label {
 input { 
     display: block; 
     margin-top: 10px;
-    width: 200px;
+    width: 60%;
 }
 textarea { 
     display: block; 
     margin-top: 10px; 
+    width: 90%;
 }
 input[type="submit"] {
     font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif, Helvetica, sans-serif;
