@@ -42,7 +42,7 @@
       <p style="text-indent: 40px;">
           This has been one of my favorite questions to ask people.
           I think someone's music taste can tell you a lot about a person and can be
-          a great conversation piece. Fill out this form to suggest a album
+          a great conversation piece. Fill out this form to suggest an album or song
           for me to listen to!
           <br>
           <br>
@@ -50,7 +50,8 @@
 
       <img src="imgs/monkey_dance_cropped.gif" class="monkey_dance">
       
-      <form action="#" method = "get">
+      <form action="https://api.web3forms.com/submit" method="POST">
+        <input type="hidden" name="access_key" value="b138b0ef-43ba-4cc8-8c0c-7f44396b71cd">
         Name <input type="text" name="name" id="name" required placeholder="your name">
         <br>
         Where are you from? <input type="text" name="from" id="from" required placeholder="country/state"> 
@@ -61,8 +62,9 @@
         <br>
         Why this request? <br>
         <textarea name="why" id="why" rows="10" cols="40"></textarea>
-        <br><br>
+        <br>
         <input type="submit" value="Submit!">
+        <br>
     </form>
     </div>
     

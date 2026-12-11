@@ -64,6 +64,7 @@ nav {
     background-color: #a4d3d6;
     color: #287277;
     font-weight: bold;
+    font-size: 18px;
     text-align: left;
     padding: 15px;
     word-spacing: 5px;
@@ -353,10 +354,11 @@ figcaption {
 
 /* --- REQUESTS --------------------------------- */
 form { 
-    background-color: rgb(206, 226, 234);
     color: #185054;
     font-weight: bold;
-    width: 40%; padding: 10px; 
+    width: 40%; 
+    margin-left: 20px;
+    padding: 10px; 
 }
 label { 
     float: left; 
@@ -370,20 +372,46 @@ label {
 input { 
     display: block; 
     margin-top: 10px;
-    width: 60%;
+    padding-left: 10px;
+    width: 250px;
+    height: 30px;
+    outline: none;
+    font-weight: 200;
+    color: #185054;
+    border-radius: 10px;
+}
+input::placeholder {
+    color: #428a8f;
+}
+input:focus {
+    border: 2px solid #823386;
 }
 textarea { 
     display: block; 
     margin-top: 10px; 
+    padding-left: 10px;
+    padding-top: 10px;
     width: 90%;
+    outline: none;
+    font-weight: 200;
+    color: #185054;
+    border-radius: 10px;
+}
+textarea:focus {
+    border: 2px solid #823386;
 }
 input[type="submit"] {
-    font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif, Helvetica, sans-serif;
+    display: flex;
+    font-weight: 400;
     width: 100px; 
     font-size: 20px;
-    color: #a4d3d6;
+    color: #d8eff1;
+    gap: 10px;
+    border: none;
+    border-radius: 10px;
     border-color: #287277;
     background-color: #287277;
+    cursor: pointer;
 }
 .monkey_dance {
     float: right;
